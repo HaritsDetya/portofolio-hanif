@@ -45,19 +45,19 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-16 md:py-24 relative overflow-hidden">
+    <section id="contact" className="py-16 md:py-24 relative overflow-hidden bg-[#040D1A]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="flex flex-col items-center text-center mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono mb-3">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#012147] border border-[#F1B82D]/40 text-[#F1B82D] text-xs font-mono mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             <span>LET'S CONNECT</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
             Hubungi & Kolaborasi
           </h2>
-          <p className="mt-3 text-slate-400 text-sm sm:text-base max-w-2xl">
+          <p className="mt-3 text-slate-300 text-sm sm:text-base max-w-2xl">
             Terbuka untuk kesempatan karir Full-Time (Electrical Engineer / Protection / Distribution), program Graduate Trainee / OJT, maupun proyek riset ketenagalistrikan.
           </p>
         </div>
@@ -68,7 +68,7 @@ export default function Contact() {
           <div className="lg:col-span-6 flex flex-col justify-between space-y-4">
             
             {/* WhatsApp Card */}
-            <div className="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            <div className="p-6 rounded-2xl bg-[#0A1B30] border border-[#183860] hover:border-[#F1B82D]/40 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
                   <div className="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20">
@@ -83,7 +83,7 @@ export default function Contact() {
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleCopyPhone}
-                    className="p-2 rounded-lg bg-slate-950 text-slate-400 hover:text-white border border-slate-800 text-xs flex items-center gap-1"
+                    className="p-2 rounded-lg bg-[#040D1A] text-slate-400 hover:text-white border border-[#183860] text-xs flex items-center gap-1"
                     title="Salin Nomor"
                   >
                     {copiedPhone ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
@@ -103,10 +103,10 @@ export default function Contact() {
             </div>
 
             {/* Email 1: UGM Official */}
-            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            <div className="p-5 rounded-2xl bg-[#0A1B30] border border-[#183860] hover:border-[#F1B82D]/40 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center border border-cyan-500/20">
+                  <div className="w-11 h-11 rounded-xl bg-[#012147] text-[#F1B82D] flex items-center justify-center border border-[#F1B82D]/30">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -118,15 +118,15 @@ export default function Contact() {
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleCopyEmail1}
-                    className="p-2 rounded-lg bg-slate-950 text-slate-400 hover:text-white border border-slate-800 text-xs flex items-center gap-1"
+                    className="p-2 rounded-lg bg-[#040D1A] text-slate-400 hover:text-white border border-[#183860] text-xs flex items-center gap-1"
                     title="Salin Email"
                   >
-                    {copiedEmail1 ? <Check className="w-4 h-4 text-cyan-400" /> : <Copy className="w-4 h-4" />}
+                    {copiedEmail1 ? <Check className="w-4 h-4 text-[#F1B82D]" /> : <Copy className="w-4 h-4" />}
                   </button>
                   
                   <a
                     href={`mailto:${personalInfo.email}`}
-                    className="px-3 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-1 transition-colors shadow-sm"
+                    className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-[#F1B82D] to-[#E5A823] text-[#040D1A] font-bold text-xs flex items-center gap-1 transition-colors shadow-sm"
                   >
                     <span>Kirim</span>
                   </a>
@@ -135,10 +135,10 @@ export default function Contact() {
             </div>
 
             {/* Email 2: Personal Gmail */}
-            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            <div className="p-5 rounded-2xl bg-[#0A1B30] border border-[#183860] hover:border-[#F1B82D]/40 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center border border-indigo-500/20">
+                  <div className="w-11 h-11 rounded-xl bg-[#012147] text-blue-300 flex items-center justify-center border border-blue-500/30">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -150,15 +150,15 @@ export default function Contact() {
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleCopyEmail2}
-                    className="p-2 rounded-lg bg-slate-950 text-slate-400 hover:text-white border border-slate-800 text-xs flex items-center gap-1"
+                    className="p-2 rounded-lg bg-[#040D1A] text-slate-400 hover:text-white border border-[#183860] text-xs flex items-center gap-1"
                     title="Salin Email Pribadi"
                   >
-                    {copiedEmail2 ? <Check className="w-4 h-4 text-indigo-400" /> : <Copy className="w-4 h-4" />}
+                    {copiedEmail2 ? <Check className="w-4 h-4 text-blue-400" /> : <Copy className="w-4 h-4" />}
                   </button>
                   
                   <a
                     href={`mailto:${personalInfo.secondaryEmail}`}
-                    className="px-3 py-1.5 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-slate-950 font-bold text-xs flex items-center gap-1 transition-colors shadow-sm"
+                    className="px-3.5 py-1.5 rounded-lg bg-[#012147] hover:bg-[#0D3B66] text-white border border-[#183860] font-semibold text-xs flex items-center gap-1 transition-colors shadow-sm"
                   >
                     <span>Kirim</span>
                   </a>
@@ -167,10 +167,10 @@ export default function Contact() {
             </div>
 
             {/* LinkedIn Card */}
-            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            <div className="p-5 rounded-2xl bg-[#0A1B30] border border-[#183860] hover:border-[#F1B82D]/40 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
+                  <div className="w-11 h-11 rounded-xl bg-blue-600/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
                     <Linkedin className="w-5 h-5" />
                   </div>
                   <div>
@@ -192,8 +192,8 @@ export default function Contact() {
             </div>
 
             {/* Location Pill */}
-            <div className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800/80 flex items-center gap-2.5 text-xs text-slate-400">
-              <MapPin className="w-4 h-4 text-rose-400 shrink-0" />
+            <div className="p-3.5 rounded-xl bg-[#040D1A] border border-[#183860] flex items-center gap-2.5 text-xs text-slate-300">
+              <MapPin className="w-4 h-4 text-[#D92525] shrink-0" />
               <span>Domisili: {personalInfo.location}</span>
             </div>
 
@@ -201,13 +201,13 @@ export default function Contact() {
 
           {/* Right Column: Quick Interactive WhatsApp Composer */}
           <div className="lg:col-span-6">
-            <div className="h-full p-6 sm:p-8 rounded-2xl bg-slate-900/90 border border-slate-800 shadow-xl flex flex-col justify-between">
+            <div className="h-full p-6 sm:p-8 rounded-2xl bg-[#0A1B30] border border-[#183860] shadow-xl flex flex-col justify-between">
               <div>
                 <h3 className="text-lg font-bold text-white mb-1 flex items-center gap-2">
-                  <Send className="w-4 h-4 text-cyan-400" />
+                  <Send className="w-4 h-4 text-[#F1B82D]" />
                   <span>Kirim Pesan Instan ke WhatsApp</span>
                 </h3>
-                <p className="text-xs text-slate-400 mb-6">
+                <p className="text-xs text-slate-300 mb-6">
                   Tulis pesan singkat di bawah ini dan otomatis terformat ke aplikasi WhatsApp Hanif.
                 </p>
 
@@ -221,7 +221,7 @@ export default function Contact() {
                       placeholder="Contoh: HR PT PLN / Recruiter Energi / Rekan Dosen"
                       value={senderName}
                       onChange={(e) => setSenderName(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#040D1A] border border-[#183860] text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-[#F1B82D] transition-colors"
                     />
                   </div>
 
@@ -234,22 +234,22 @@ export default function Contact() {
                       placeholder="Contoh: Kami tertarik mengajak diskusi mengenai peluang karir Electrical Engineer / konsultasi optimasi sistem tenaga..."
                       value={customMessage}
                       onChange={(e) => setCustomMessage(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors resize-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#040D1A] border border-[#183860] text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-[#F1B82D] transition-colors resize-none"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 hover:shadow-cyan-500/40 transition-all"
+                    className="w-full py-3 rounded-xl bg-gradient-to-r from-[#F1B82D] via-[#F5C247] to-[#E5A823] hover:from-[#E5A823] hover:to-[#D99A15] text-[#040D1A] font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#F1B82D]/20 hover:shadow-[#F1B82D]/40 transition-all"
                   >
-                    <MessageCircle className="w-4 h-4" />
+                    <MessageCircle className="w-4 h-4 stroke-[2.5]" />
                     <span>Lanjutkan Kirim ke WhatsApp</span>
                   </button>
                 </form>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-800 text-center">
-                <p className="text-[11px] text-slate-500">
+              <div className="mt-6 pt-4 border-t border-[#183860] text-center">
+                <p className="text-[11px] text-slate-400">
                   Respon aktif biasanya dalam 1x24 jam di hari kerja.
                 </p>
               </div>
