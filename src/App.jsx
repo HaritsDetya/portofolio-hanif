@@ -8,6 +8,7 @@ import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Education from './components/Education';
 import Contact from './components/Contact';
+import Gallery from './components/Gallery';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
         <Specialization />
         <CapstoneProject />
         <Experience />
+        <Gallery />
         <Skills />
         <Education />
         <Contact />

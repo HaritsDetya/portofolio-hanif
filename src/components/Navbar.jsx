@@ -25,6 +25,7 @@ export default function Navbar() {
     { name: "Spesialisasi", href: "#specialization" },
     { name: "Skripsi & Riset", href: "#capstone" },
     { name: "Pengalaman", href: "#experience" },
+    { name: "Galeri", href: "#gallery" },
     { name: "Keahlian", href: "#skills" },
     { name: "Pendidikan", href: "#education" },
     { name: "Kontak", href: "#contact" }
