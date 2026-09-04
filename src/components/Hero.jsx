@@ -1,7 +1,6 @@
 import React from 'react';
 import { personalInfo } from '../data/portfolioData';
 import { 
-  Download, 
   Linkedin, 
   MessageCircle, 
   MapPin, 
@@ -106,15 +105,6 @@ export default function Hero() {
               >
                 <MessageCircle className="w-4 h-4 text-emerald-600" />
                 <span>Hubungi via WhatsApp</span>
-              </a>
-
-              <a
-                href={personalInfo.resumePdf}
-                download="Muhamad-Hanif-Rahman-Aziz-Resume.pdf"
-                className="p-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 hover:text-[#012147] transition-colors hidden sm:flex items-center justify-center shadow-xs"
-                title="Download CV (PDF)"
-              >
-                <Download className="w-5 h-5" />
               </a>
 
               <a

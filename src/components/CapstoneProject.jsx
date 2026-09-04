@@ -24,11 +24,11 @@ export default function CapstoneProject() {
             <span>FEATURED CAPSTONE RESEARCH • SKRIPSI UGM</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#012147] tracking-tight max-w-4xl leading-tight">
+          <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#012147] tracking-tight max-w-4xl leading-snug">
             {capstoneProject.title}
           </h2>
 
-          <p className="mt-4 text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
+          <p className="mt-3 text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
             {capstoneProject.summary}
           </p>
 
@@ -45,16 +45,16 @@ export default function CapstoneProject() {
           </div>
         </div>
 
-        {/* Metric Highlights Banner (Quantitative Impact) */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+        {/* Metric Highlights Banner (Quantitative Impact - 4 Cards) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
           {capstoneProject.resultsComparison.map((res, idx) => (
             <div 
               key={idx}
-              className="p-5 rounded-2xl bg-white border border-slate-200 shadow-md shadow-slate-100 flex flex-col justify-between hover:border-[#F1B82D] hover:shadow-lg transition-all group"
+              className="p-5 rounded-2xl bg-white border border-slate-200 shadow-md shadow-slate-100 flex flex-col justify-between hover:border-[#012147]/40 hover:shadow-lg transition-all group"
             >
               <div>
-                <span className="text-[10px] font-mono text-slate-500 font-bold uppercase tracking-wider block mb-1">
-                  {res.parameter}
+                <span className="text-[11px] font-mono text-slate-500 font-bold uppercase tracking-wider block mb-1.5">
+                  {res.metric}
                 </span>
                 <div className="flex items-center gap-1.5 my-1">
                   {idx === 0 || idx === 2 ? (
@@ -63,16 +63,26 @@ export default function CapstoneProject() {
                     <TrendingUp className="w-5 h-5 text-[#B8860B] shrink-0" />
                   )}
                   <span className="text-xl sm:text-2xl font-extrabold text-[#012147] tracking-tight">
-                    {res.change}
+                    {res.improvement}
                   </span>
+                </div>
+                <div className="text-xs text-slate-600 mt-2 space-y-0.5">
+                  <div className="flex justify-between text-[11px]">
+                    <span className="text-slate-400">Sebelum:</span>
+                    <span className="font-semibold text-slate-700">{res.before}</span>
+                  </div>
+                  <div className="flex justify-between text-[11px]">
+                    <span className="text-slate-400">Sesudah:</span>
+                    <span className="font-bold text-[#012147]">{res.after}</span>
+                  </div>
                 </div>
               </div>
 
-              <div className="mt-3 pt-3 border-t border-slate-100">
-                <p className="text-[11px] text-slate-600 font-mono font-medium flex items-center gap-1">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                  <span className="line-clamp-1">{res.status}</span>
-                </p>
+              <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                <span className="text-[10px] text-slate-500 font-mono truncate max-w-[170px]">{res.standard}</span>
+                <span className="text-[10px] font-bold font-mono px-1.5 py-0.5 bg-emerald-100 text-emerald-800 rounded">
+                  {res.status}
+                </span>
               </div>
             </div>
           ))}

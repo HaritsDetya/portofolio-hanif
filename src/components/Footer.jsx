@@ -1,6 +1,6 @@
 import React from 'react';
 import { personalInfo } from '../data/portfolioData';
-import { Zap, ArrowUp, Download, Linkedin, Mail, MessageCircle } from 'lucide-react';
+import { ArrowUp, Linkedin, Mail, MessageCircle } from 'lucide-react';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -8,33 +8,28 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-[#183860] bg-[#012147] text-white pt-12 pb-8 relative">
+    <footer className="border-t border-[#183860] bg-[#012147] text-white pt-10 pb-8 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-[#0D3B66]">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 border-b border-[#0D3B66]">
           
-          {/* Brand Info */}
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-white/10 border border-[#F1B82D]/60 flex items-center justify-center text-[#F1B82D] font-bold shadow-md shadow-black/20">
-              <Zap className="w-5 h-5 fill-[#F1B82D] text-[#F1B82D]" />
-            </div>
-            <div>
-              <span className="font-extrabold text-white text-base block">
-                {personalInfo.name}
-              </span>
-              <span className="text-xs text-[#F1B82D] font-mono">
-                Sarjana Terapan Teknik Elektro • Universitas Gadjah Mada
-              </span>
-            </div>
+          {/* Brand Info (Tanpa Logo) */}
+          <div className="text-center md:text-left">
+            <span className="font-extrabold text-white text-lg block tracking-tight">
+              {personalInfo.name}
+            </span>
+            <span className="text-xs text-[#F1B82D] font-mono mt-0.5 block">
+              Sarjana Terapan Teknik Elektro • Universitas Gadjah Mada
+            </span>
           </div>
 
           {/* Social and Action icons */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5">
             <a
               href={personalInfo.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2.5 rounded-xl bg-white/10 hover:bg-emerald-500 hover:text-white border border-white/10 text-slate-200 transition-colors"
+              className="p-2.5 rounded-xl bg-white/10 hover:bg-emerald-600 text-slate-200 hover:text-white transition-colors border border-white/10"
               title="WhatsApp"
             >
               <MessageCircle className="w-4 h-4" />
@@ -44,7 +39,7 @@ export default function Footer() {
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2.5 rounded-xl bg-white/10 hover:bg-blue-600 hover:text-white border border-white/10 text-slate-200 transition-colors"
+              className="p-2.5 rounded-xl bg-white/10 hover:bg-[#0A66C2] text-slate-200 hover:text-white transition-colors border border-white/10"
               title="LinkedIn"
             >
               <Linkedin className="w-4 h-4" />
@@ -52,25 +47,16 @@ export default function Footer() {
 
             <a
               href={`mailto:${personalInfo.email}`}
-              className="p-2.5 rounded-xl bg-white/10 hover:bg-[#F1B82D] hover:text-[#012147] border border-white/10 text-slate-200 transition-colors"
-              title="Email"
+              className="p-2.5 rounded-xl bg-white/10 hover:bg-[#F1B82D] text-slate-200 hover:text-[#012147] transition-colors border border-white/10"
+              title="Email UGM"
             >
               <Mail className="w-4 h-4" />
             </a>
 
-            <a
-              href={personalInfo.resumePdf}
-              download="Muhamad-Hanif-Rahman-Aziz-Resume.pdf"
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#F1B82D] hover:bg-[#E5A823] text-[#012147] font-extrabold text-xs transition-colors shadow-sm"
-            >
-              <Download className="w-3.5 h-3.5 stroke-[2.5]" />
-              <span>Resume</span>
-            </a>
-
             <button
               onClick={scrollToTop}
-              className="p-2.5 rounded-xl bg-white/10 hover:bg-white hover:text-[#012147] border border-white/10 text-slate-200 transition-colors cursor-pointer"
-              title="Back to Top"
+              className="p-2.5 rounded-xl bg-white/10 hover:bg-white text-slate-200 hover:text-[#012147] transition-colors border border-white/10 cursor-pointer ml-2"
+              title="Kembali ke Atas"
             >
               <ArrowUp className="w-4 h-4" />
             </button>
