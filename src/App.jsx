@@ -2,13 +2,13 @@ import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import StatsCounter from './components/StatsCounter';
+import FeaturedProject from './components/FeaturedProject';
 import Specialization from './components/Specialization';
 import CapstoneProject from './components/CapstoneProject';
 import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Education from './components/Education';
 import Contact from './components/Contact';
-import Gallery from './components/Gallery';
 import Footer from './components/Footer';
 
 export default function App() {
@@ -18,10 +18,10 @@ export default function App() {
       <main>
         <Hero />
         <StatsCounter />
+        <FeaturedProject />
         <Specialization />
         <CapstoneProject />
         <Experience />
-        <Gallery />
         <Skills />
         <Education />
         <Contact />

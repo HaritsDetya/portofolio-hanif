@@ -27,10 +27,19 @@ export default function Hero() {
           {/* Left Column: Bio & Intro */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
             
-            {/* Status Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#F1B82D] text-[#012147] text-xs font-bold font-mono mb-6 shadow-sm">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>Lulusan Sarjana Terapan UGM • Telah Yudisium</span>
+            {/* Status Pill Badges */}
+            <div className="flex flex-wrap items-center gap-2.5 mb-6">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#F1B82D] text-[#012147] text-xs font-bold font-mono shadow-sm">
+                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                <span>Lulusan Sarjana Terapan UGM • Telah Yudisium</span>
+              </div>
+              <a
+                href="#featured-project"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 border border-blue-200 text-[#012147] text-xs font-bold transition-all shadow-xs"
+              >
+                <Zap className="w-3.5 h-3.5 text-[#B8860B] fill-[#F1B82D]" />
+                <span>Proyek Terkini: PLTS 242 Desa (PLN Enjiniring)</span>
+              </a>
             </div>
 
             {/* Main Headline */}
@@ -52,7 +61,7 @@ export default function Hero() {
 
             {/* Description Paragraph */}
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl font-normal">
-              Fokus mendalam pada <strong className="text-slate-900 font-bold">Sistem Tenaga Listrik, Proteksi & Gardu Induk 150 kV, Optimasi Distribusi PSO</strong>, dan <strong className="text-slate-900 font-bold">Simulasi EBT (PVsyst, PLTS & BESS)</strong>. Berpengalaman riset rekonfigurasi jaringan GI Sragen dan magang industri di PT PLN (UID Jateng & ULTG Surakarta) serta PT Pertamina Geothermal Energy.
+              Fokus mendalam pada <strong className="text-slate-900 font-bold">Sistem Tenaga Listrik, Proteksi & Gardu Induk 150 kV, Optimasi Distribusi PSO</strong>, dan <strong className="text-slate-900 font-bold">Simulasi EBT (PVsyst, PLTS & BESS)</strong>. Berpengalaman riset rekonfigurasi jaringan GI Sragen, perencanaan PLTS 242 desa untuk PT PLN Enjiniring, serta magang di PT PLN (UID Jateng & ULTG Surakarta) dan PT Pertamina Geothermal Energy.
             </p>
 
             {/* Quick Meta Location & Education */}
@@ -72,13 +81,21 @@ export default function Hero() {
             </div>
 
             {/* CTAs Button Group */}
-            <div className="flex flex-wrap items-center gap-3.5 w-full sm:w-auto">
+            <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+              <a
+                href="#featured-project"
+                className="flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#012147] hover:bg-[#0D3B66] text-white font-extrabold text-sm hover:-translate-y-0.5 transition-all shadow-md shadow-[#012147]/20 w-full sm:w-auto"
+              >
+                <Zap className="w-4 h-4 fill-[#F1B82D] text-[#F1B82D]" />
+                <span>Proyek Terkini (PLTS)</span>
+              </a>
+
               <a
                 href="#capstone"
-                className="flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-[#F1B82D] via-[#F5C247] to-[#E5A823] hover:from-[#E5A823] hover:to-[#D99A15] text-[#012147] font-extrabold text-sm shadow-md shadow-[#F1B82D]/25 hover:shadow-lg hover:shadow-[#F1B82D]/40 hover:-translate-y-0.5 transition-all w-full sm:w-auto"
+                className="flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-[#F1B82D] to-[#E5A823] hover:from-[#E5A823] hover:to-[#D49517] text-[#012147] font-extrabold text-sm hover:-translate-y-0.5 transition-all shadow-md shadow-[#F1B82D]/20 w-full sm:w-auto"
               >
                 <BookOpen className="w-4 h-4 stroke-[2.5]" />
-                <span>Lihat Riset Skripsi (PSO)</span>
+                <span>Riset Skripsi (PSO)</span>
               </a>
 
               <a

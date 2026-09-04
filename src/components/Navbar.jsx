@@ -22,10 +22,10 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Tentang", href: "#about" },
+    { name: "Proyek Terkini", href: "#featured-project" },
     { name: "Spesialisasi", href: "#specialization" },
     { name: "Skripsi & Riset", href: "#capstone" },
-    { name: "Pengalaman", href: "#experience" },
-    { name: "Galeri", href: "#gallery" },
+    { name: "Pengalaman & Pengabdian", href: "#experience" },
     { name: "Keahlian", href: "#skills" },
     { name: "Pendidikan", href: "#education" },
     { name: "Kontak", href: "#contact" }
