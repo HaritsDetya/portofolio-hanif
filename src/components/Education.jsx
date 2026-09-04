@@ -45,7 +45,7 @@ export default function Education() {
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="text-xs font-mono font-bold text-[#012147] bg-white px-3 py-1 rounded-full border border-slate-200 shadow-2xs">
-                    Sarjana Terapan (D4) • Telah Yudisium
+                    Sarjana Terapan (S.Tr.T.) • Telah Yudisium
                   </span>
                   
                   <div className="flex items-center gap-1.5 text-[#012147] font-extrabold text-sm bg-[#F1B82D]/20 px-3 py-1 rounded-full border border-[#F1B82D]/60">

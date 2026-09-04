@@ -4,7 +4,7 @@ export const personalInfo = {
   role: "Electrical Power System & Renewable Energy Engineer",
   tagline: "Power Systems • Proteksi & Gardu Induk 150 kV • Distribusi & Optimasi PSO • Integrasi EBT (PLTS & BESS)",
   institution: "Universitas Gadjah Mada (UGM)",
-  major: "Sarjana Terapan (D4) Teknologi Rekayasa Elektro",
+  major: "Sarjana Terapan (S.Tr.T.) Teknologi Rekayasa Elektro",
   status: "Lulusan Sarjana Terapan UGM • Telah Yudisium",
   gpa: "3.77 / 4.00",
   location: "Jetis, Bantul, D.I. Yogyakarta, Indonesia",
@@ -452,7 +452,7 @@ export const softSkillsList = [
 
 export const educationList = [
   {
-    degree: "Sarjana Terapan (D.Tr. / D4) Teknologi Rekayasa Elektro",
+    degree: "Sarjana Terapan Teknik (S.Tr.T.) Teknologi Rekayasa Elektro",
     institution: "Universitas Gadjah Mada (UGM)",
     department: "Departemen Teknik Elektro dan Informatika, Sekolah Vokasi",
     location: "Sleman, D.I. Yogyakarta",
