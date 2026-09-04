@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import StatsCounter from './components/StatsCounter';
 import Specialization from './components/Specialization';
+import CapstoneProject from './components/CapstoneProject';
 import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Education from './components/Education';
@@ -29,6 +30,7 @@ export default function App() {
         <Hero />
         <StatsCounter />
         <Specialization />
+        <CapstoneProject />
         <Experience />
         <Skills />
         <Education />

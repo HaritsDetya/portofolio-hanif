@@ -1,0 +1,137 @@
+=== Keyword [PLN] at 42690 ===
+tegangan minimum meningkat dari 0.869 pu menjadi 0.9026 pu, atau meningkat sekitar 3.87%, sehingga telah berada di atas batas minimum 0.90 pu sesuai SPLN T6.001:2013.\\n","\\n"],"B":[723],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em","e":"disc","g":"1","k":"1.7em"},{"Y":"1.47702em","f":true,"h":true,"l":true},{"Y":"1.477em","e":"disc","g":"1"
+
+=== Keyword [PLN] at 52387 ===
+":"A"},{"A?":"K","A":172.86485684907035,"B":86.39999999999992,"D":1557.6477975124699,"C":137.74914315092968,"_":"LBjg6jhYThRw24zH","a":{"C":{"A":["PT PLN (Persero) Unit Induk Distribusi Jawa Tengah dan D.I. Yogyakarta (UID Jateng & DIY)\\n","Electrical Distribution Planning-Intern\\n","\\n"],"B":[60,-1,30,-1,33,-1,8],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em
+
+=== Keyword [PLN] at 53140 ===
+h":"A"},{"A?":"K","A":295.99912623984955,"B":86.39999999999992,"D":1791.4794565633906,"C":137.7494763529297,"_":"LBnWq2LhBGSGPH7k","a":{"C":{"A":["PT PLN (Persero) – Unit Induk Distribusi Jawa Tengah dan Daerah Istimewa Yogyakarta merupakan unit regional dari perusahaan penyedia tenaga listrik milik negara yang bertanggung jawab atas perencanaan dan operasional sistem distribusi tenaga listrik di 
+
+=== Keyword [PLN] at 60217 ===
+":"A"},{"A?":"K","A":172.86485684907032,"B":86.39999999999986,"D":1557.6477975124699,"C":137.74914315092968,"_":"LBhF55Hq7lN72k4d","a":{"C":{"A":["PT PLN (Persero) Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta\\n","Electrical Engineering-Intern\\n","\\n"],"B":[26,-1,3,-3,5,-2,2,-2,1,-2,4,-3,1,-3,1,-3,2,-1,4,-1,1,-2,4,-7,1,-5,6,-16,34,-23,9],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"
+
+=== Keyword [PLN] at 61074 ===
+h":"A"},{"A?":"K","A":276.3714091451171,"B":86.40000000000009,"D":1791.4794565633906,"C":235.73559085488282,"_":"LBTYrK3HS11FJZp9","a":{"C":{"A":["PT PLN (Persero) – Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta merupakan unit regional transmisi dari perusahaan penyedia tenaga listrik milik negara yang bertanggung jawab atas pengoperasian, pemeliharaan, dan proteksi jaringan transmisi se
+
+=== Keyword [Proteksi] at 80013 ===
+","h":"A"},{"A?":"K","A":172.86485684907035,"B":86.39999999999986,"D":1260.696475409558,"C":39.762695446976565,"_":"LB5pphs392zHY7L9","a":{"C":{"A":["Proteksi Sistem Tenaga Listrik | Feb 2026 – Jun 2026 & Feb 2025 – Jun 2025\\n"],"B":[-8,3,-2,2,-1,3,-4,4,-5,3,-2,3,-1,8,-6,2,-14,4,-2,2,-1,2,-5,11,-7,16,-1,11,-96,1],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","
+
+=== Keyword [Gardu] at 60258 ===
+B":86.39999999999986,"D":1557.6477975124699,"C":137.74914315092968,"_":"LBhF55Hq7lN72k4d","a":{"C":{"A":["PT PLN (Persero) Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta\\n","Electrical Engineering-Intern\\n","\\n"],"B":[26,-1,3,-3,5,-2,2,-2,1,-2,4,-3,1,-3,1,-3,2,-1,4,-1,1,-2,4,-7,1,-5,6,-16,34,-23,9],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","c":"
+
+=== Keyword [Gardu] at 61117 ===
+:86.40000000000009,"D":1791.4794565633906,"C":235.73559085488282,"_":"LBTYrK3HS11FJZp9","a":{"C":{"A":["PT PLN (Persero) – Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta merupakan unit regional transmisi dari perusahaan penyedia tenaga listrik milik negara yang bertanggung jawab atas pengoperasian, pemeliharaan, dan proteksi jaringan transmisi serta gardu induk 150 kV di wilayah Surakarta
+
+=== Keyword [Kamojang] at 68079 ===
+,"B":86.39999999999986,"D":1557.6477975124699,"C":137.74914315092968,"_":"LBFHzqXG55llsHKC","a":{"C":{"A":["PT Pertamina Geothermal Energy Tbk – Area Kamojang Bandung\\n","Electrical Engineering-Intern\\n","\\n"],"B":[4,-5,2,-9,1,-2,3,-2,2,-1,7,-1,1,-3,1,-5,2,-1,4,-2,3,-2,3,-4,3,-6,2,-2,5,-1,4,-2,11,-3,32],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","c":"just
+
+=== Keyword [Kamojang] at 68822 ===
+,"B":86.40000000000009,"D":1791.4794565633906,"C":235.73559085488282,"_":"LBCcMVKW6mYM7fhG","a":{"C":{"A":["PT Pertamina Geothermal Energy Tbk – Area Kamojang merupakan salah satu fasilitas pembangkit listrik tenaga panas bumi terbesar di Indonesia yang bertanggung jawab dalam menghasilkan energi listrik terbarukan melalui pemanfaatan sumber daya panas bumi serta mendukung transisi energi bersih n
+
+=== Keyword [DIgSILENT] at 28133 ===
+ung elektrifikasi desa, serta perencanaan sistem distribusi 20 kV menggunakan analisis optimasi berbasis Particle Swarm Optimization (PSO). Menguasai DIgSILENT PowerFactory, ETAP, HOMER Pro, PVsyst, Python, dan Pandapower, serta memiliki pengalaman sebagai Asisten Praktikum pada bidang sistem tenaga listrik. \\n"],"B":[388,-23,289],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.477
+
+=== Keyword [DIgSILENT] at 30635 ===
+"K","A":922.502024097035,"B":509.0591186135873,"D":1384.8853359776745,"C":31.609449276976562,"_":"LBfd9pkPKWyZRx35","a":{"C":{"A":["TOOLS & SOFTWARE: DIgSILENT PowerFactory · ETAP · PVsyst · HOMER Pro · Python · Microsoft Excel\\n"],"B":[96],"C":[{"C":"YAFdJjbTu24,1","G":"26.6537px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"J":true},{"D":true,"H":true,"N":true,"Z":true,"d":true}],"
+
+=== Keyword [DIgSILENT] at 36729 ===
+serta memperbaiki kinerja keandalan sistem melalui peningkatan ES dan pengendalian ENS/EENS. Pemodelan dan evaluasi dilakukan menggunakan Python, dan DIgSILENT PowerFactory.\\n"],"B":[812],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em"},{"Y":"1.47702em"},{"D":true,"H":true,"N":true,"Z":true,"d":true}],"D":[0,158,653,1]}},"b":{"A":[90,93,98,101
+
+=== Keyword [DIgSILENT] at 54772 ===
+"_":"LB5ygDP4zhBmLV6l","a":{"C":{"A":["Melaksanakan perencanaan sistem distribusi, analisis aliran daya, dan studi keseimbangan kapasitas menggunakan DIgSILENT PowerFactory untuk mendukung pengembangan jaringan tenaga listrik di wilayah Jawa Tengah dan Daerah Istimewa Yogyakarta. \\n","Menyusun kajian teknis integrasi pembangkit listrik tenaga surya (PLTS) berkapasitas 455 kWp dan Battery Energy S
+
+=== Keyword [ETAP] at 28157 ===
+serta perencanaan sistem distribusi 20 kV menggunakan analisis optimasi berbasis Particle Swarm Optimization (PSO). Menguasai DIgSILENT PowerFactory, ETAP, HOMER Pro, PVsyst, Python, dan Pandapower, serta memiliki pengalaman sebagai Asisten Praktikum pada bidang sistem tenaga listrik. \\n"],"B":[388,-23,289],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.47702em","c":"justify"},{"D
+
+=== Keyword [ETAP] at 30660 ===
+"B":509.0591186135873,"D":1384.8853359776745,"C":31.609449276976562,"_":"LBfd9pkPKWyZRx35","a":{"C":{"A":["TOOLS & SOFTWARE: DIgSILENT PowerFactory · ETAP · PVsyst · HOMER Pro · Python · Microsoft Excel\\n"],"B":[96],"C":[{"C":"YAFdJjbTu24,1","G":"26.6537px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"J":true},{"D":true,"H":true,"N":true,"Z":true,"d":true}],"D":[0,16,80]}},"b":{"A":[
+
+=== Keyword [ETAP] at 80804 ===
+_":"LBBjSFdv7MKcxz6y","a":{"C":{"A":["Berfokus pada koordinasi dan pengujian sistem proteksi tenaga listrik melalui simulasi dan analisis menggunakan ETAP, serta mendampingi mahasiswa dalam pengaturan dan pengujian perangkat relai proteksi seperti OCR, OUVR, dan SEPAM.\\n"],"B":[1,-1,7,-5,2,-4,1,-2,2,-2,6,-2,1,-3,1,-3,2,-3,1,-1,2,-5,1,-5,3,-1,1,-1,5,-11,4,-8,1,-4,2,-5,2,-6,1,-7,1,-1,2,-7,2,-1,5,-4
+
+=== Keyword [Karimunjawa] at 55090 ===
+i pembangkit listrik tenaga surya (PLTS) berkapasitas 455 kWp dan Battery Energy Storage System (BESS) berkapasitas 1,823 MWh pada sistem kelistrikan Karimunjawa guna meningkatkan pemanfaatan energi terbarukan. \\n","Melakukan evaluasi keseimbangan kapasitas gardu induk serta kemampuan alih beban untuk mendukung perencanaan pemeliharaan dan memastikan keandalan operasi sistem pada kondisi kontinge
+
+=== Keyword [Penelitian] at 35941 ===
+,"h":"A"},{"A?":"K","A":473.69403131474394,"B":93.37317455012555,"D":1760.3815117941797,"C":431.70716871357814,"_":"LB4N8cBgMw92jgfH","a":{"C":{"A":["Penelitian berfokus pada peningkatan keandalan sistem distribusi GI Sragen yang mengalami pembebanan berlebih pada Penyulang SRN06 dan SRN16. Metode Particle Swarm Optimization (PSO) digunakan untuk menentukan konfigurasi rekonfigurasi jaringan melal
+
+=== Keyword [Penelitian] at 135151 ===
+"A?":"H","A":75.14852099431855}},{"A?":"K","A":52.548,"B":86.4,"D":1127.984,"C":90.404,"_":"LBPljdrmV4Q794LH","a":{"C":{"A":["Diagram Alir Metodologi Penelitian\\n"],"B":[35],"C":[{"C":"YAFdJjbTu24,1","G":"62.9733px","I":"bold","M":"#01416b","Y":"1.39996em","c":"start"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":true}],"D":[0,35]}},"b":{},"d":"A","h":"A"},{"A?":"J","A":428.04318869710835,"B
+
+=== Keyword [Penelitian] at 173166 ===
+62695}},{"A?":"K","A":52.54799999999998,"B":86.39999999999998,"D":1412.54522437065,"C":65.00762790599195,"_":"LBcny70LzbHK88CM","a":{"C":{"A":["Objek Penelitian & Data Penyulang SRN06 & SRN16\\n"],"B":[48],"C":[{"C":"YAFdJjbTu24,1","G":"54.9735px","I":"bold","M":"#01416b","Y":"1.39996em","c":"start"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":true}],"D":[0,48]}},"b":{"A":[48]},"d":"A","g":f
+
+=== Keyword [Surakarta] at 60277 ===
+6,"D":1557.6477975124699,"C":137.74914315092968,"_":"LBhF55Hq7lN72k4d","a":{"C":{"A":["PT PLN (Persero) Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta\\n","Electrical Engineering-Intern\\n","\\n"],"B":[26,-1,3,-3,5,-2,2,-2,1,-2,4,-3,1,-3,1,-3,2,-1,4,-1,1,-2,4,-7,1,-5,6,-16,34,-23,9],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"D":true
+
+=== Keyword [Surakarta] at 61136 ===
+"D":1791.4794565633906,"C":235.73559085488282,"_":"LBTYrK3HS11FJZp9","a":{"C":{"A":["PT PLN (Persero) – Unit Layanan Transmisi dan Gardu Induk (ULTG) Surakarta merupakan unit regional transmisi dari perusahaan penyedia tenaga listrik milik negara yang bertanggung jawab atas pengoperasian, pemeliharaan, dan proteksi jaringan transmisi serta gardu induk 150 kV di wilayah Surakarta\\n","\\n"],"B":[30
+
+=== Keyword [Surakarta] at 61358 ===
+aga listrik milik negara yang bertanggung jawab atas pengoperasian, pemeliharaan, dan proteksi jaringan transmisi serta gardu induk 150 kV di wilayah Surakarta\\n","\\n"],"B":[30,-1,1,-3,5,-2,2,-2,1,-2,3,-12,5,-1,1,-1,3,-2,13,-7,4,-4,57,-1,76,-3,26,-1,6,-1,2,-1,1,-1,4,-1,10,-3,1,-2,2,-1,1,-6,1,-2,2,-1,6,-1,10,-4,16,-19,2,-16,7],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.477em",
+
+=== Keyword [DIALux] at 82237 ===
+0625,"_":"LBMjdbHQDc84Wgq4","a":{"C":{"A":["Berfokus pada perancangan dan implementasi instalasi listrik penerangan, simulasi pencahayaan menggunakan DIALux, serta pendampingan mahasiswa dalam penyusunan wiring diagram dan implementasi rangkaian ATS, LDR, TDR, saklar hotel, dan seri-paralel dengan memperhatikan aspek keselamatan instalasi.\\n"],"B":[16,-3,5,-2,4,-2,14,-4,1,-2,2,-4,1,-7,3,-1,1,-2,2
+
+=== Keyword [BESS] at 55037 ===
+ewa Yogyakarta. \\n","Menyusun kajian teknis integrasi pembangkit listrik tenaga surya (PLTS) berkapasitas 455 kWp dan Battery Energy Storage System (BESS) berkapasitas 1,823 MWh pada sistem kelistrikan Karimunjawa guna meningkatkan pemanfaatan energi terbarukan. \\n","Melakukan evaluasi keseimbangan kapasitas gardu induk serta kemampuan alih beban untuk mendukung perencanaan pemeliharaan dan mema
+
+=== Keyword [PLTS] at 27947 ===
+haraan gardu induk, dan perencanaan sistem distribusi. Memiliki pengalaman mengerjakan berbagai proyek kelistrikan, termasuk perencanaan dan simulasi PLTS menggunakan PVsyst untuk mendukung elektrifikasi desa, serta perencanaan sistem distribusi 20 kV menggunakan analisis optimasi berbasis Particle Swarm Optimization (PSO). Menguasai DIgSILENT PowerFactory, ETAP, HOMER Pro, PVsyst, Python, dan Pan
+
+=== Keyword [PLTS] at 54975 ===
+aringan tenaga listrik di wilayah Jawa Tengah dan Daerah Istimewa Yogyakarta. \\n","Menyusun kajian teknis integrasi pembangkit listrik tenaga surya (PLTS) berkapasitas 455 kWp dan Battery Energy Storage System (BESS) berkapasitas 1,823 MWh pada sistem kelistrikan Karimunjawa guna meningkatkan pemanfaatan energi terbarukan. \\n","Melakukan evaluasi keseimbangan kapasitas gardu induk serta kemampua
+
+=== Keyword [Solar] at 29623 ===
+0.60250652795312,"_":"LBMgM0GbfH0sWSYZ","a":{"C":{"A":["HARD SKILLS: Power System Analysis · Distribution System Planning · Power System Protection · Solar PV Planning & Simulation · Substation & Electrical Installation · Data Analysis\\n"],"B":[180],"C":[{"C":"YAFdJjbTu24,1","G":"26.6537px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"J":true},{"D":true,"H":true,"N":true,"Z":true,"d"
+
+=== Keyword [Hanif] at 400447 ===
+age%2Cversion&signer=document-rpc&version=56"}]}}},"version":110,"timestamp":1788515583721,"contributors":{"UAFTc3kvE8I":1788514888070}},"I":"Muhamad Hanif Rahman Aziz","K":"VIEWER","L":"B","M":"C","N":{"5":"e5mccA9UBSY2q2HdE","D4":"prod-us2","N":"AAABoGvx2VKOOb8XTlGLVQ","6":0,"7":"1788517096595-0","BP":{"QkNiAdIi245T2nQ5E":{"A":"QkNiAdIi245T2nQ5E","B":{"A":"BAFrzQ-kGYo","B":"UAFTc3kvE8I"},"H":"B"
+
+=== Keyword [Aziz] at 400460 ===
+&signer=document-rpc&version=56"}]}}},"version":110,"timestamp":1788515583721,"contributors":{"UAFTc3kvE8I":1788514888070}},"I":"Muhamad Hanif Rahman Aziz","K":"VIEWER","L":"B","M":"C","N":{"5":"e5mccA9UBSY2q2HdE","D4":"prod-us2","N":"AAABoGvx2VKOOb8XTlGLVQ","6":0,"7":"1788517096595-0","BP":{"QkNiAdIi245T2nQ5E":{"A":"QkNiAdIi245T2nQ5E","B":{"A":"BAFrzQ-kGYo","B":"UAFTc3kvE8I"},"H":"B","E":"OWNER",
+
+=== Keyword [Elektro] at 27675 ===
+178662,"D":1388.2349795733953,"C":431.70716871357814,"_":"LBXW619WWx41GknY","a":{"C":{"A":["Mahasiswa tingat akhir Sarjana Terapan Teknologi Rekayasa Elektro Universitas Gadjah Mada dengan pengalaman di bidang sistem tenaga listrik, meliputi proteksi sistem tenaga, pemeliharaan gardu induk, dan perencanaan sistem distribusi. Memiliki pengalaman mengerjakan berbagai proyek kelistrikan, termasuk per
+
+=== Keyword [Elektro] at 31147 ===
+"D":1388.2349795733953,"C":87.58525115444141,"_":"LBB5SDLDjNJFjhwt","a":{"C":{"A":["Universitas Gadjah Mada\\n","Sarjana Terapan – Teknologi Rekayasa Elektro\\n","Aug 2022 – Nov 2026 | GPA 3.77/4.00\\n","Status: Telah menyelesaikan studi & yudisium\\n"],"B":[150],"C":[{"C":"YAFdJjbTu24,1","G":"15.9873px","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em"},{"Y":"1.47702em"},{"Y":"1.477em"}
+
+=== Keyword [Elektro] at 34356 ===
+D":1388.2349795733953,"C":186.74220040190625,"_":"LBvzx6kq5bhHQM1Z","a":{"C":{"A":["Universitas Gadjah Mada\\n","Sarjana Terapan – Teknologi Rekayasa Elektro\\n","Aug 2022 – Nov 2026 | GPA 3.77/4.00\\n","Status: Telah menyelesaikan studi & yudisium\\n"],"B":[150],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em"},{"Y":"1.47702em"},{"Y":"1.477em"}
+
+=== Keyword [Elektro] at 74768 ===
+907035,"B":86.39999999999986,"D":1488.494749899463,"C":88.75608589995312,"_":"LBlcb0cGXyJMPjYN","a":{"C":{"A":["Asisten Praktikum - Departemen Teknik Elektro dan Informatika, Sekolah Vokasi, UGM\\n","\\n"],"B":[84],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em"},{"Y":"1.47702em"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":tru
+
+=== Keyword [Elektro] at 76975 ===
+00009,"D":1791.4794565633906,"C":235.73559085488282,"_":"LBTvjFY5WFFRsHYH","a":{"C":{"A":["Sebagai bagian dari kegiatan akademik di Departemen Teknik Elektro dan Informatika, saya beberapa kali dipercaya untuk berperan sebagai Asisten Praktikum, khususnya pada mata kuliah yang berkaitan dengan bidang kelistrikan. Setiap semester, dosen pengampu membuka kesempatan bagi mahasiswa minimal semester 4 
+
+=== Keyword [UGM] at 74809 ===
+749899463,"C":88.75608589995312,"_":"LBlcb0cGXyJMPjYN","a":{"C":{"A":["Asisten Praktikum - Departemen Teknik Elektro dan Informatika, Sekolah Vokasi, UGM\\n","\\n"],"B":[84],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","c":"justify"},{"Y":"1.477em"},{"Y":"1.47702em"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":true}],"D":[0,82,1,1]}},"b":{"A":[83,1]},"d"
+
+=== Keyword [UGM] at 376253 ===
+885ba1c%26X-Amz-SignedHeaders%3Dhost%26response-expires%3DFri%252C%252004%2520Sep%25202026%252011%253A23%253A27%2520GMT&osig=AAAAAAAAAAAAAAAAAAAAANptpUGMC0F-JCytSzAXEJC8hCoad3leTBAzl92kKjNg&page=6&signed=brand%2Cdisableexport%2Cfallback%2Cpage%2Cversion&signer=document-rpc&version=56"},{"bucket":"document-export.canva.com","key":"1uQNs/DAHUJe1uQNs/51/thumbnail/0007.png","page":7,"pageHash":-655371
+
+=== Keyword [Project] at 22792 ===
+z","B":{"A":true,"D":1.0}}],"c":{"A":{"D":681.6,"C":54.457},"B":167.1637865456928,"C":78.73722118920838,"D":"A","E":"A"},"e":{},"f":[{"A":{"C":{"A":["Project\\n"],"B":[8],"C":[{"C":"YAFdJjbTu24,1","G":"40.333px","I":"bold","M":"#13294b","Y":"1.2em"},{"c":"start"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":true}],"D":[0,7,1]}},"B":{},"D":{"D":681.6,"C":54.457},"F":"B"}],"h":{"A?":"H","A":54.
+
+=== Keyword [Project] at 23667 ===
+z","B":{"A":true,"D":1.0}}],"c":{"A":{"D":681.6,"C":54.457},"B":457.4124430146411,"C":78.73722118920978,"D":"A","E":"A"},"e":{},"f":[{"A":{"C":{"A":["Project & Pengabdian\\n"],"B":[21],"C":[{"C":"YAFdJjbTu24,1","G":"40.333px","I":"bold","M":"#13294b","Y":"1.2em"},{"c":"start"},{"D":true,"H":true,"J":true,"N":true,"Z":true,"d":true}],"D":[0,20,1]}},"B":{},"D":{"D":681.6,"C":54.457},"F":"B"}],"h":{"
+
+=== Keyword [Project] at 35421 ===
+"A"},{"A?":"K","A":378.93827861679085,"B":93.37317455012533,"D":1760.3815117941797,"C":88.75575269795313,"_":"LBWXv7rYZ2L0XNZV","a":{"C":{"A":["Final Project/SKRIPSI: “Rekonfigurasi Jaringan Menggunakan Metode Particle Swarm Optimization untuk Meningkatkan Keandalan Sistem Distribusi pada GI Sragen”\\n"],"B":[157],"C":[{"C":"YAFdJjbTu24,1","G":"33.3202px","I":"bold","M":"#01416b","Y":"1.47702em","
+
+=== Keyword [Education] at 935874 ===
+reator-tier-top:brand:1":{"A":"Canva Creator","B":"Canva Creator","D":{"A":"Canva Creator","B":"Canva Creator"}},"canva:district:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:district:org:1":{"A":"Canva for District Organizations","B":"Canva for District Organizations","D":{"A":"Canva for District Organizations","B":"Canva for District Organiza
+
+=== Keyword [Education] at 935890 ===
+brand:1":{"A":"Canva Creator","B":"Canva Creator","D":{"A":"Canva Creator","B":"Canva Creator"}},"canva:district:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:district:org:1":{"A":"Canva for District Organizations","B":"Canva for District Organizations","D":{"A":"Canva for District Organizations","B":"Canva for District Organizations"}},"canva:
+
+=== Keyword [Education] at 935917 ===
+r","B":"Canva Creator","D":{"A":"Canva Creator","B":"Canva Creator"}},"canva:district:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:district:org:1":{"A":"Canva for District Organizations","B":"Canva for District Organizations","D":{"A":"Canva for District Organizations","B":"Canva for District Organizations"}},"canva:education-class:brand:1":{"
+
+=== Keyword [Education] at 935933 ===
+eator","D":{"A":"Canva Creator","B":"Canva Creator"}},"canva:district:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:district:org:1":{"A":"Canva for District Organizations","B":"Canva for District Organizations","D":{"A":"Canva for District Organizations","B":"Canva for District Organizations"}},"canva:education-class:brand:1":{"A":"Canva Educat
+
+=== Keyword [Education] at 936177 ===
+trict Organizations","D":{"A":"Canva for District Organizations","B":"Canva for District Organizations"}},"canva:education-class:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:education-school:brand:1":{"A":"Canva Education","B":"Education","D":{"A":"Canva Education","B":"Education"}},"canva:enterprise:brand:0":{"A":"Canva Enterprise","B":"Canva

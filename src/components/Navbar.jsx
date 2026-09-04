@@ -8,7 +8,8 @@ import {
   Sun, 
   Moon, 
   ExternalLink,
-  ChevronRight
+  ChevronRight,
+  BookOpen
 } from 'lucide-react';
 
 export default function Navbar({ darkMode, setDarkMode }) {
@@ -26,6 +27,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
   const navLinks = [
     { name: "Tentang", href: "#about" },
     { name: "Spesialisasi", href: "#specialization" },
+    { name: "Skripsi & Riset", href: "#capstone" },
     { name: "Pengalaman", href: "#experience" },
     { name: "Keahlian", href: "#skills" },
     { name: "Pendidikan", href: "#education" },
@@ -57,12 +59,16 @@ export default function Navbar({ darkMode, setDarkMode }) {
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-1 lg:gap-2 bg-slate-900/60 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-sm">
+          <nav className="hidden md:flex items-center gap-1 lg:gap-1.5 bg-slate-900/60 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-sm">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:text-cyan-400 hover:bg-slate-800/60 rounded-full transition-all duration-200"
+                className={`px-3.5 py-1.5 text-xs font-medium rounded-full transition-all duration-200 ${
+                  link.name === 'Skripsi & Riset'
+                    ? 'text-cyan-300 bg-cyan-950/40 border border-cyan-800/50 hover:bg-cyan-900/50'
+                    : 'text-slate-300 hover:text-cyan-400 hover:bg-slate-800/60'
+                }`}
               >
                 {link.name}
               </a>

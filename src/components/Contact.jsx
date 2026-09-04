@@ -13,15 +13,22 @@ import {
 } from 'lucide-react';
 
 export default function Contact() {
-  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copiedEmail1, setCopiedEmail1] = useState(false);
+  const [copiedEmail2, setCopiedEmail2] = useState(false);
   const [copiedPhone, setCopiedPhone] = useState(false);
   const [customMessage, setCustomMessage] = useState('');
   const [senderName, setSenderName] = useState('');
 
-  const handleCopyEmail = () => {
+  const handleCopyEmail1 = () => {
     navigator.clipboard.writeText(personalInfo.email);
-    setCopiedEmail(true);
-    setTimeout(() => setCopiedEmail(false), 2500);
+    setCopiedEmail1(true);
+    setTimeout(() => setCopiedEmail1(false), 2500);
+  };
+
+  const handleCopyEmail2 = () => {
+    navigator.clipboard.writeText(personalInfo.secondaryEmail);
+    setCopiedEmail2(true);
+    setTimeout(() => setCopiedEmail2(false), 2500);
   };
 
   const handleCopyPhone = () => {
@@ -51,7 +58,7 @@ export default function Contact() {
             Hubungi & Kolaborasi
           </h2>
           <p className="mt-3 text-slate-400 text-sm sm:text-base max-w-2xl">
-            Terbuka untuk peluang karir full-time, program Graduate Trainee, proyek rekayasa kelistrikan, maupun diskusi seputar sistem tenaga listrik.
+            Terbuka untuk kesempatan karir Full-Time (Electrical Engineer / Protection / Distribution), program Graduate Trainee / OJT, maupun proyek riset ketenagalistrikan.
           </p>
         </div>
 
@@ -95,48 +102,79 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Email Card */}
-            <div className="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            {/* Email 1: UGM Official */}
+            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center border border-cyan-500/20">
-                    <Mail className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center border border-cyan-500/20">
+                    <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-base font-bold text-white">Email Resmi UGM</h4>
-                    <p className="text-xs text-slate-400 font-mono mt-0.5 truncate max-w-[200px] sm:max-w-xs">{personalInfo.email}</p>
+                    <h4 className="text-sm font-bold text-white">Email Resmi UGM</h4>
+                    <p className="text-xs text-slate-400 font-mono mt-0.5 truncate max-w-[180px] sm:max-w-xs">{personalInfo.email}</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-2">
                   <button
-                    onClick={handleCopyEmail}
+                    onClick={handleCopyEmail1}
                     className="p-2 rounded-lg bg-slate-950 text-slate-400 hover:text-white border border-slate-800 text-xs flex items-center gap-1"
                     title="Salin Email"
                   >
-                    {copiedEmail ? <Check className="w-4 h-4 text-cyan-400" /> : <Copy className="w-4 h-4" />}
+                    {copiedEmail1 ? <Check className="w-4 h-4 text-cyan-400" /> : <Copy className="w-4 h-4" />}
                   </button>
                   
                   <a
                     href={`mailto:${personalInfo.email}`}
-                    className="px-3.5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 transition-colors shadow-sm"
+                    className="px-3 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-1 transition-colors shadow-sm"
                   >
-                    <span>Email</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
+                    <span>Kirim</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* Email 2: Personal Gmail */}
+            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3.5">
+                  <div className="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center border border-indigo-500/20">
+                    <Mail className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-bold text-white">Email Pribadi</h4>
+                    <p className="text-xs text-slate-400 font-mono mt-0.5 truncate max-w-[180px] sm:max-w-xs">{personalInfo.secondaryEmail}</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={handleCopyEmail2}
+                    className="p-2 rounded-lg bg-slate-950 text-slate-400 hover:text-white border border-slate-800 text-xs flex items-center gap-1"
+                    title="Salin Email Pribadi"
+                  >
+                    {copiedEmail2 ? <Check className="w-4 h-4 text-indigo-400" /> : <Copy className="w-4 h-4" />}
+                  </button>
+                  
+                  <a
+                    href={`mailto:${personalInfo.secondaryEmail}`}
+                    className="px-3 py-1.5 rounded-lg bg-indigo-500 hover:bg-indigo-400 text-slate-950 font-bold text-xs flex items-center gap-1 transition-colors shadow-sm"
+                  >
+                    <span>Kirim</span>
                   </a>
                 </div>
               </div>
             </div>
 
             {/* LinkedIn Card */}
-            <div className="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
+            <div className="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition-all shadow-xl">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
-                    <Linkedin className="w-6 h-6" />
+                  <div className="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
+                    <Linkedin className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-base font-bold text-white">LinkedIn Profile</h4>
+                    <h4 className="text-sm font-bold text-white">LinkedIn Profile</h4>
                     <p className="text-xs text-slate-400 font-mono mt-0.5">Muhamad Hanif Rahman Aziz</p>
                   </div>
                 </div>
@@ -147,14 +185,14 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center gap-1.5 transition-colors shadow-sm"
                 >
-                  <span>Lihat Profil</span>
+                  <span>Profil</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>
 
             {/* Location Pill */}
-            <div className="p-4 rounded-xl bg-slate-950/80 border border-slate-800/80 flex items-center gap-3 text-xs text-slate-400">
+            <div className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800/80 flex items-center gap-2.5 text-xs text-slate-400">
               <MapPin className="w-4 h-4 text-rose-400 shrink-0" />
               <span>Domisili: {personalInfo.location}</span>
             </div>
@@ -176,11 +214,11 @@ export default function Contact() {
                 <form onSubmit={handleSendCustomWA} className="space-y-4">
                   <div>
                     <label className="block text-xs font-mono text-slate-300 mb-1.5">
-                      Nama / Perusahaan Anda:
+                      Nama / Perusahaan / Instansi Anda:
                     </label>
                     <input
                       type="text"
-                      placeholder="Contoh: HR PT ABCD / Dosen Pembimbing"
+                      placeholder="Contoh: HR PT PLN / Recruiter Energi / Rekan Dosen"
                       value={senderName}
                       onChange={(e) => setSenderName(e.target.value)}
                       className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors"
@@ -193,7 +231,7 @@ export default function Contact() {
                     </label>
                     <textarea
                       rows="4"
-                      placeholder="Contoh: Kami tertarik mengajak diskusi terkait lowongan Electrical Engineer / konsultasi sistem proteksi..."
+                      placeholder="Contoh: Kami tertarik mengajak diskusi mengenai peluang karir Electrical Engineer / konsultasi optimasi sistem tenaga..."
                       value={customMessage}
                       onChange={(e) => setCustomMessage(e.target.value)}
                       className="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-cyan-500 transition-colors resize-none"
